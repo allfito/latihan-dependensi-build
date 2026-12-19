@@ -5,20 +5,11 @@ const PORT = process.env.PORT || 3000;
 
 /** Menjumlahkan dua angka. */
 function tambah(a, b) {
-  return a + b;
-}
+  return a + b
+  // sengaja rusak: kurung kurawal tidak ditutup untuk menguji pipeline
 
 app.get("/", (req, res) => {
-  res.json({
-    message: "Latihan Pertemuan 13 - Standar Pengelolaan Dependensi dan Build",
-    hasil: tambah(2, 3),
-  });
+  res.json({ message: "rusak" });
 });
-
-if (require.main === module) {
-  app.listen(PORT, () => {
-    console.log(`Server berjalan di http://localhost:${PORT}`);
-  });
-}
 
 module.exports = { app, tambah };
