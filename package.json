@@ -11,7 +11,7 @@
   "author": "Fito Al Anshori (E41252686)",
   "license": "MIT",
   "dependencies": {
-    "express": "4.22.3",
+    "express": "5.3.0",
     "lodash": "4.18.1"
   },
   "engines": {
