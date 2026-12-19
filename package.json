@@ -1,0 +1,19 @@
+{
+  "name": "latihan-dependensi-build",
+  "version": "1.0.0",
+  "description": "Latihan Pertemuan 13: Standar Pengelolaan Dependensi dan Build",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node --check index.js",
+    "test": "node --test"
+  },
+  "author": "Fito Al Anshori (E41252686)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "4.18.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
